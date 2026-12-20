@@ -14,6 +14,9 @@ Made for HackClub Advent following their tutorial
 
 ---
 
+## What it does?
+the lights switch on and off infinitely and nothing more, it just looks cool 🔥🔥🔥
+
 ## Prices:
 - JLCPCB PCB Price: 4$
 - CONN HEADER VERT 2POS 2.54MM x 1: 0.10$
