@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aga Clicker
+# Saint PCB Ornament
 
 <div>
 <img src="Github/front.png" alt="PCB Front" width="350">
