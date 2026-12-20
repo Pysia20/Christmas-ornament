@@ -24,7 +24,7 @@ Made for HackClub Advent following their tutorial
 - RES 1K OHM 5% 1/4W AXIAL x 1: 0.10$
 - TRIMMER 50K OHM 0.5W PC PIN TOP x 1: 2.19$
 - IC OSC SINGLE TIMER 100KHZ 8-DIP x 1: 0.74$
-- IC DECADE COUNTER 10BIT 16DIP 1.39$
+- IC DECADE COUNTER 10BIT 16DIP x 1: 1.39$
 
 <img src="Github/schem.png" alt="PCB Front" width="350">
 <img src="Github/pcb.png" alt="PCB Back" width="350">
