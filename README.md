@@ -29,6 +29,11 @@ the lights switch on and off infinitely and nothing more, it just looks cool ðŸ”
 - IC OSC SINGLE TIMER 100KHZ 8-DIP x 1: 0.74$
 - IC DECADE COUNTER 10BIT 16DIP x 1: 1.39$
 
+## How It was made
+### I used:
+- KiCad for the PCB
+- Gimp for Img editing
+
 <img src="Github/schem.png" alt="PCB Front" width="350">
 <img src="Github/pcb.png" alt="PCB Back" width="350">
 
